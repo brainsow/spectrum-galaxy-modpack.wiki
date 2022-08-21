@@ -14,6 +14,8 @@ Below is a selection of mods by category.
 - More Blocks
 - More Building Blocks Mod
 - MoreLogBlocks
+- ReCraft
+- Twigs
 
 #### Items
 
@@ -24,6 +26,7 @@ Below is a selection of mods by category.
 #### Mobs
 
 - More Axolotl Variants Mod
+- Untitled Duck Mod
 
 ### Technology
 
@@ -79,6 +82,7 @@ Below is a selection of mods by category.
 - Cats Expanded
 - Fox Pet
 - Pigeon Post
+- Shadew's Foxes
 
 ### Vanilla Improvements
 
@@ -105,6 +109,8 @@ Below is a selection of mods by category.
 - Immersive Weathering
 - Iris
 - MAmbience
+- This Rocks!
+- Windchimes
 
 ### Identification
 
@@ -114,11 +120,14 @@ Below is a selection of mods by category.
 ### Debugging
 
 - Enhanced Block Entities
+- Spark
 
 ### GUI/HUD Enhancements
 
 - Pick Up Notifier
 - Rainbowify
+- Roughly Enough Items
+- Roughly Enough Resources
 
 ### Inventory Management
 
@@ -126,6 +135,7 @@ Below is a selection of mods by category.
 - Don't Drop It!
 - Inventory Tabs
 - Shifty Hotbar
+- WTHIT
 
 ### Libraries / Mod Dependencies
 
@@ -141,6 +151,13 @@ Below is a selection of mods by category.
 - OwO
 - Patchouli
 - Reborn Core
+- Puzzles Lib
+- Revelationary
+- Trinkets
+
+### World Generation
+
+- WilderWorld
 
 ### Quality of Life Improvements
 
@@ -149,6 +166,9 @@ Below is a selection of mods by category.
 - FallingTree
 - Furnace Recycle
 - Journeymap
+- Right Click Harvest (NOTE: May not be present in future versions)
+- Visual Workbench
+- Your Items Are Safe
 
 ### Metaverse
 
@@ -163,6 +183,7 @@ Below is a selection of mods by category.
 - LazyDFU
 - Lithium
 - Phosphor
+- Sodium
 
 #### Client Optimization
 
@@ -173,10 +194,12 @@ Below is a selection of mods by category.
 #### Server Optimization
 
 - Concurrent Chunk Management Engine (C2ME)
+- ServerCore
 
 ### Photos
 
 - PictureSign
+- Slide Show
 
 ### Multiplayer / Server-Only Mods
 
@@ -194,3 +217,9 @@ Below is a selection of mods by category.
 - Bee Buddies
 - Cammie's Wearable Backpacks
 - Pride Furnaces
+
+### Macro Editing
+
+- Js Macros
+- WorldEdit
+- WorldEdit Items
