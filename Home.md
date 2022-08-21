@@ -89,7 +89,7 @@ These mods mostly add more blocks, more items or more mobs to the game.
 Gain specific abilities by controlling magic and technology
 
 - Botania
-- Create
+- [[Create]]
 - [[Tech Reborn]]
 - Light Emitting Diode
 - Pipe
@@ -98,7 +98,7 @@ Gain specific abilities by controlling magic and technology
 
 - Joban Client Mod
 - Minecraft Transit Railway
-- Create
+- [[Create]]
 
 ### Immersion
 
