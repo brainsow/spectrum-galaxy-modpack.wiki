@@ -8,6 +8,8 @@ Below is a selection of mods by category.
 
 ### More Variants
 
+These mods mostly add more blocks, more items or more mobs to the game.
+
 #### Blocks
 
 - Blockus
@@ -30,15 +32,15 @@ Below is a selection of mods by category.
 
 ### Technology
 
+Gain specific abilities by controlling magic and technology
+
 - Botania
 - Create
 - Tech Reborn
 - Light Emitting Diode
 - Pipe
 
-### Player Avatar Customization
 
-- Cosmetica
 
 ### Decorations
 
@@ -61,9 +63,7 @@ Below is a selection of mods by category.
 - Jello
 - Painter's Blocks (NOTE: May not exist in upcoming releases)
 
-### Economy
 
-- Numismatic Overhaul
 
 ### Transportation
 
@@ -73,6 +73,7 @@ Below is a selection of mods by category.
 ### Food
 
 - Bagel's Baking
+- Farmer's Delight
 
 ### Mobs
 
@@ -112,30 +113,87 @@ Below is a selection of mods by category.
 - This Rocks!
 - Windchimes
 
-### Identification
+### Quality of Life Improvements
 
-- megane
-- The One Probe (NOTE: may not exist in upcoming releases)
+- Death Finder
+- Duggus Maximus
+- FallingTree
+- Furnace Recycle
+- Journeymap
+- Right Click Harvest (NOTE: May not be present in future versions)
+- Visual Workbench
+- Your Items Are Safe
 
-### Debugging
-
-- Enhanced Block Entities
-- Spark
-
-### GUI/HUD Enhancements
-
-- Pick Up Notifier
-- Rainbowify
-- Roughly Enough Items
-- Roughly Enough Resources
-
-### Inventory Management
+#### Inventory Management
 
 - Cammie's Wearable Backpacks
 - Don't Drop It!
 - Inventory Tabs
 - Shifty Hotbar
 - WTHIT
+
+#### GUI/HUD Enhancements
+
+- Pick Up Notifier
+- Rainbowify
+- Roughly Enough Items
+- Roughly Enough Resources
+
+#### Identification
+
+- megane
+- The One Probe (NOTE: may not exist in upcoming releases)
+
+### Metaverse / Social / Multiplayer
+
+#### Economy
+
+- Numismatic Overhaul
+
+- Emotecraft
+- Plasmo Voice Chat
+- Webstreamer
+- Cosmetica
+
+#### Photos
+
+- PictureSign
+- Slide Show
+
+#### Pride
+
+- Bee Buddies
+- Cammie's Wearable Backpacks
+- Pride Furnaces
+
+#### Server-Only Mods
+
+- FabricHomes
+- FabricTPA
+- FabricWarps
+- Get Off My Lawn ReServed
+- Holograms
+- Player Roles
+
+### Optimization
+
+- FerriteCore
+- Krypton
+- LazyDFU
+- Lithium
+- Phosphor
+- Sodium
+
+#### Client Optimization
+
+- DashLoader
+- Dynamic FPS
+- Indium
+
+#### Server Optimization
+
+- Concurrent Chunk Management Engine (C2ME)
+- ServerCore
 
 ### Libraries / Mod Dependencies
 
@@ -159,67 +217,15 @@ Below is a selection of mods by category.
 
 - WilderWorld
 
-### Quality of Life Improvements
-
-- Death Finder
-- Duggus Maximus
-- FallingTree
-- Furnace Recycle
-- Journeymap
-- Right Click Harvest (NOTE: May not be present in future versions)
-- Visual Workbench
-- Your Items Are Safe
-
-### Metaverse
-
-- Emotecraft
-- Plasmo Voice Chat
-- Webstreamer
-
-### Optimization
-
-- FerriteCore
-- Krypton
-- LazyDFU
-- Lithium
-- Phosphor
-- Sodium
-
-#### Client Optimization
-
-- DashLoader
-- Dynamic FPS
-- Indium
-
-#### Server Optimization
-
-- Concurrent Chunk Management Engine (C2ME)
-- ServerCore
-
-### Photos
-
-- PictureSign
-- Slide Show
-
-### Multiplayer / Server-Only Mods
-
-- FabricHomes
-- FabricTPA
-- FabricWarps
-- Get Off My Lawn ReServed
-- Holograms
-- Player Roles
-
-### LGBTQIA+
-
-(Some of these mods are mentioned in other categories)
-
-- Bee Buddies
-- Cammie's Wearable Backpacks
-- Pride Furnaces
-
 ### Macro Editing
 
 - Js Macros
 - WorldEdit
 - WorldEdit Items
+
+### Debugging
+
+NOTE: Some mods below may not be included with modpack, as they are intended for technical users.
+
+- Enhanced Block Entities
+- Spark
