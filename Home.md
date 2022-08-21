@@ -90,7 +90,7 @@ Gain specific abilities by controlling magic and technology
 
 - Botania
 - Create
-- Tech Reborn
+- [[Tech Reborn]]
 - Light Emitting Diode
 - Pipe
 
