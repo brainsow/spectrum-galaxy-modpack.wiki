@@ -6,15 +6,32 @@ This is a wiki meant to accompany the Spectrum Galaxy modpack.
 
 Below is a selection of mods by category.
 
-### Blocks
+### More Variants
+
+#### Blocks
 
 - Blockus
+- More Blocks
+- More Building Blocks Mod
+- MoreLogBlocks
+
+#### Items
+
+- More Beautiful Buttons
+- More Doors
+- More Geodes
+
+#### Mobs
+
+- More Axolotl Variants Mod
 
 ### Technology
 
 - Botania
 - Create
 - Tech Reborn
+- Light Emitting Diode
+- Pipe
 
 ### Player Avatar Customization
 
@@ -32,6 +49,23 @@ Below is a selection of mods by category.
 - Exline's Doors
 - Exline's Furniture
 - Florist's Mod
+- Half Doors
+- MineGate - MoreBlocks
+- NiceMod
+
+### Color
+
+- Jello
+- Painter's Blocks (NOTE: May not exist in upcoming releases)
+
+### Economy
+
+- Numismatic Overhaul
+
+### Transportation
+
+- Joban Client Mod
+- Minecraft Transit Railway
 
 ### Food
 
@@ -43,6 +77,8 @@ Below is a selection of mods by category.
 - Capybara
 - Caracal
 - Cats Expanded
+- Fox Pet
+- Pigeon Post
 
 ### Vanilla Improvements
 
@@ -54,6 +90,8 @@ Below is a selection of mods by category.
 - Enchanted Vertical Slabs
 - Enchanting Infuser
 - Farmer's Delight
+- Lanterns Belong on Walls
+- Plated
 
 ### Immersion
 
@@ -62,15 +100,32 @@ Below is a selection of mods by category.
 - ChickensShed
 - Custom Fog
 - Farsight Mod
+- Immersive Amethyst
+- Immersive Portals (NOTE: may not exist in upcoming releases)
+- Immersive Weathering
+- Iris
+- MAmbience
+
+### Identification
+
+- megane
+- The One Probe (NOTE: may not exist in upcoming releases)
 
 ### Debugging
 
 - Enhanced Block Entities
 
-### ADHD
+### GUI/HUD Enhancements
+
+- Pick Up Notifier
+- Rainbowify
+
+### Inventory Management
 
 - Cammie's Wearable Backpacks
 - Don't Drop It!
+- Inventory Tabs
+- Shifty Hotbar
 
 ### Libraries / Mod Dependencies
 
@@ -79,12 +134,21 @@ Below is a selection of mods by category.
 - Fabric API
 - Fabric Language Kotlin
 - FlytreLib
+- Forge Config API Port
+- Geckolib
+- Inventory Profiles Next
+- JamLib
+- OwO
+- Patchouli
+- Reborn Core
 
 ### Quality of Life Improvements
 
 - Death Finder
 - Duggus Maximus
 - FallingTree
+- Furnace Recycle
+- Journeymap
 
 ### Metaverse
 
@@ -95,18 +159,38 @@ Below is a selection of mods by category.
 ### Optimization
 
 - FerriteCore
+- Krypton
+- LazyDFU
+- Lithium
+- Phosphor
 
 #### Client Optimization
 
 - DashLoader
 - Dynamic FPS
+- Indium
 
 #### Server Optimization
 
 - Concurrent Chunk Management Engine (C2ME)
 
-### Server-Only Mods
+### Photos
+
+- PictureSign
+
+### Multiplayer / Server-Only Mods
 
 - FabricHomes
 - FabricTPA
 - FabricWarps
+- Get Off My Lawn ReServed
+- Holograms
+- Player Roles
+
+### LGBTQIA+
+
+(Some of these mods are mentioned in other categories)
+
+- Bee Buddies
+- Cammie's Wearable Backpacks
+- Pride Furnaces
