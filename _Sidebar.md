@@ -1,3 +1,3 @@
 * [[Spectrum Galaxy Wiki]]
-- [[Mods]]
-- [[Debugging]]
+* [[Mods]]
+* [[Debugging]]
