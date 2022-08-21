@@ -148,14 +148,14 @@ Gain specific abilities by controlling magic and technology
 
 ### Metaverse / Social / Multiplayer
 
-#### Economy
-
-- Numismatic Overhaul
-
 - Emotecraft
 - Plasmo Voice Chat
 - Webstreamer
 - Cosmetica
+
+#### Economy
+
+- Numismatic Overhaul
 
 #### Photos
 
