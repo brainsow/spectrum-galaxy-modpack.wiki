@@ -4,86 +4,7 @@ This is a wiki meant to accompany the Spectrum Galaxy modpack.
 
 ## Mods
 
-Below is a selection of mods by category.
-
-### More Variants
-
-These mods mostly add more blocks, more items or more mobs to the game.
-
-#### Blocks
-
-- Blockus
-- More Blocks
-- More Building Blocks Mod
-- MoreLogBlocks
-- ReCraft
-- Twigs
-
-#### Items
-
-- More Beautiful Buttons
-- More Doors
-- More Geodes
-
-#### Mobs
-
-- More Axolotl Variants Mod
-- Untitled Duck Mod
-
-### Technology
-
-Gain specific abilities by controlling magic and technology
-
-- Botania
-- Create
-- Tech Reborn
-- Light Emitting Diode
-- Pipe
-
-
-
-### Decorations
-
-- Adorn
-- Another Furniture Mod
-- Candlestick
-- Cozy Cabincore (C3)
-- Dramatic Doors (Fabric)
-- Dwayne 'The Block' Johnson
-- Exline's Awnings
-- Exline's Doors
-- Exline's Furniture
-- Florist's Mod
-- Half Doors
-- MineGate - MoreBlocks
-- NiceMod
-
-### Color
-
-- Jello
-- Painter's Blocks (NOTE: May not exist in upcoming releases)
-
-
-
-### Transportation
-
-- Joban Client Mod
-- Minecraft Transit Railway
-
-### Food
-
-- Bagel's Baking
-- Farmer's Delight
-
-### Mobs
-
-- Bee Buddies
-- Capybara
-- Caracal
-- Cats Expanded
-- Fox Pet
-- Pigeon Post
-- Shadew's Foxes
+Below is a selection of mods by category. Please note that some mods are mentioned more than once because they fit into multiple categories.
 
 ### Vanilla Improvements
 
@@ -97,6 +18,87 @@ Gain specific abilities by controlling magic and technology
 - Farmer's Delight
 - Lanterns Belong on Walls
 - Plated
+
+### More Variants
+
+These mods mostly add more blocks, more items or more mobs to the game.
+
+#### Blocks
+
+- Blockus
+- Cozy Cabincore (C3)
+- Dwayne 'The Block' Johnson
+- More Blocks
+- More Building Blocks Mod
+- MoreLogBlocks
+- ReCraft
+- Twigs
+
+#### Color
+
+- Jello
+- Painter's Blocks (NOTE: May not exist in upcoming releases)
+- Rainbowify
+
+#### Decorations
+
+- Adorn
+- Another Furniture Mod
+- Candlestick
+- Cozy Cabincore (C3)
+- Exline's Awnings
+- Exline's Doors
+- Exline's Furniture
+- MineGate - MoreBlocks
+- NiceMod
+
+#### Doors
+
+- Dramatic Doors (Fabric)
+- More Doors
+- Half Doors
+
+#### Food
+
+- Bagel's Baking
+- Farmer's Delight
+
+#### Flowers
+- Botania
+- Cozy Cabincore (C3)
+- Florist's Mod
+
+#### Items
+- More Beautiful Buttons
+- More Geodes
+
+#### Friendly Mobs
+
+- Bee Buddies
+- Capybara
+- Caracal
+- Cats Expanded
+- Fox Pet
+- Pigeon Post
+- Shadew's Foxes
+- More Axolotl Variants Mod
+- Untitled Duck Mod
+
+### Technology
+
+Gain specific abilities by controlling magic and technology
+
+- Botania
+- Create
+- Tech Reborn
+- Light Emitting Diode
+- Pipe
+
+### Transportation
+
+- Joban Client Mod
+- Minecraft Transit Railway
+- Create
 
 ### Immersion
 
