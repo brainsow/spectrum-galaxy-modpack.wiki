@@ -3,3 +3,4 @@
 This is a wiki meant to accompany the Spectrum Galaxy modpack.
 
 - [[Mods]]
+- [[Debugging]]
